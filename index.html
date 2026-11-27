@@ -94,6 +94,16 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
 .row.on .mini { display: block; }
 .row .mini > i { display: block; height: 100%; width: 0; background: var(--accent); }
 
+/* Mur de logos */
+.logo-wall { display: grid; grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); gap: 12px; }
+.logo { aspect-ratio: 1; max-width: 100%; background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
+  display: grid; place-items: center; transition: transform .2s ease, border-color .2s ease; }
+.logo:hover { transform: translateY(-3px); border-color: var(--accent); }
+.logo img { width: 56%; height: 56%; object-fit: contain; }
+.logo picture { display: contents; }
+.chip img { width: 100%; height: 100%; object-fit: contain; }
+.chip.has-logo { background: transparent !important; }
+
 /* Étapes */
 section { padding-block: 64px; border-top: 1px solid var(--line); }
 .section-head { display: flex; flex-direction: column; gap: 10px; margin-bottom: 32px; max-width: 40em; }
@@ -156,16 +166,15 @@ footer { border-top: 1px solid var(--line); padding-block: 28px 40px; font-size:
 
   <div class="hero">
     <div class="hero-copy">
-      <h1>Ton PC prêt en 5 minutes.</h1>
-      <p>Tu coches Discord, Steam, Spotify, VLC… tu cliques sur Installer, et FastInstall les installe toutes à la suite, sans fenêtre ni case « Suivant ». Il garde aussi tes applis et tes pilotes à jour.</p>
+      <h1>Toutes tes applis. Un seul clic.</h1>
+      <p>Coche ce que tu veux, clique sur Installer et va te chercher à boire : FastInstall installe tout à la suite, sans fenêtres ni « Suivant ». Ensuite, il garde tes applis et tes pilotes à jour.</p>
       <div class="cta">
         <a class="btn" id="download" href="https://github.com/Lyzio-lab/lyzio-lab.github.io/releases/latest/download/FastInstall.exe">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
           Télécharger pour Windows
         </a>
-        <span class="meta">v3.1 · 109 Mo · gratuit</span>
+        <span class="meta">Gratuit · version 3.1</span>
       </div>
-      <p class="meta">Windows 10 et 11 (64 bits). Rien d'autre à installer.</p>
     </div>
 
     <div class="queue" aria-label="Exemple : installation de 5 applis">
@@ -180,6 +189,47 @@ footer { border-top: 1px solid var(--line); padding-block: 28px 40px; font-size:
 </div>
 
 <div class="wrap">
+  <section id="applis" class="apps">
+    <div class="section-head">
+      <h2>Plus de 280 applis, prêtes à installer</h2>
+      <p class="muted">Jeux, navigation, streaming, création, bureautique, sécurité, développement. En voici quelques-unes.</p>
+    </div>
+    <div class="logo-wall">
+      <span class="logo" title="Steam"><img src="logos/steam.png" alt="Steam" loading="lazy"></span>
+      <span class="logo" title="Discord"><img src="logos/discord.png" alt="Discord" loading="lazy"></span>
+      <span class="logo" title="Epic Games"><picture><source srcset="logos/epic.dark.png" media="(prefers-color-scheme: dark)"><img src="logos/epic.png" alt="Epic Games" loading="lazy"></picture></span>
+      <span class="logo" title="Riot Client"><img src="logos/riot.png" alt="Riot Client" loading="lazy"></span>
+      <span class="logo" title="Minecraft"><img src="logos/minecraft.png" alt="Minecraft" loading="lazy"></span>
+      <span class="logo" title="Xbox"><img src="logos/xbox.png" alt="Xbox" loading="lazy"></span>
+      <span class="logo" title="EA App"><img src="logos/ea.png" alt="EA App" loading="lazy"></span>
+      <span class="logo" title="Ubisoft Connect"><picture><source srcset="logos/ubisoft.dark.png" media="(prefers-color-scheme: dark)"><img src="logos/ubisoft.png" alt="Ubisoft Connect" loading="lazy"></picture></span>
+      <span class="logo" title="GeForce NOW"><img src="logos/geforcenow.png" alt="GeForce NOW" loading="lazy"></span>
+      <span class="logo" title="Google Chrome"><img src="logos/google-chrome.png" alt="Google Chrome" loading="lazy"></span>
+      <span class="logo" title="Firefox"><img src="logos/firefox.png" alt="Firefox" loading="lazy"></span>
+      <span class="logo" title="Brave"><img src="logos/brave.png" alt="Brave" loading="lazy"></span>
+      <span class="logo" title="Spotify"><img src="logos/spotify.png" alt="Spotify" loading="lazy"></span>
+      <span class="logo" title="Netflix"><img src="logos/netfilx.png" alt="Netflix" loading="lazy"></span>
+      <span class="logo" title="VLC"><img src="logos/vlc.png" alt="VLC" loading="lazy"></span>
+      <span class="logo" title="OBS Studio"><img src="logos/obs.png" alt="OBS Studio" loading="lazy"></span>
+      <span class="logo" title="WhatsApp"><img src="logos/whatsapp.png" alt="WhatsApp" loading="lazy"></span>
+      <span class="logo" title="Telegram"><img src="logos/telegram.png" alt="Telegram" loading="lazy"></span>
+      <span class="logo" title="TeamSpeak"><img src="logos/teamspeak.png" alt="TeamSpeak" loading="lazy"></span>
+      <span class="logo" title="ChatGPT"><picture><source srcset="logos/chatgpt.dark.png" media="(prefers-color-scheme: dark)"><img src="logos/chatgpt.png" alt="ChatGPT" loading="lazy"></picture></span>
+      <span class="logo" title="Claude"><img src="logos/claude.png" alt="Claude" loading="lazy"></span>
+      <span class="logo" title="Notion"><picture><source srcset="logos/notion.dark.png" media="(prefers-color-scheme: dark)"><img src="logos/notion.png" alt="Notion" loading="lazy"></picture></span>
+      <span class="logo" title="Microsoft 365"><img src="logos/office.png" alt="Microsoft 365" loading="lazy"></span>
+      <span class="logo" title="CapCut"><img src="logos/capcut.png" alt="CapCut" loading="lazy"></span>
+      <span class="logo" title="Canva"><img src="logos/canva.png" alt="Canva" loading="lazy"></span>
+      <span class="logo" title="GIMP"><img src="logos/gimp.png" alt="GIMP" loading="lazy"></span>
+      <span class="logo" title="Blender"><img src="logos/blender.png" alt="Blender" loading="lazy"></span>
+      <span class="logo" title="Visual Studio Code"><img src="logos/vscode.png" alt="Visual Studio Code" loading="lazy"></span>
+      <span class="logo" title="7-Zip"><img src="logos/7zip.png" alt="7-Zip" loading="lazy"></span>
+      <span class="logo" title="WinRAR"><img src="logos/winrar.png" alt="WinRAR" loading="lazy"></span>
+      <span class="logo" title="Bitwarden"><img src="logos/bitwarden.png" alt="Bitwarden" loading="lazy"></span>
+      <span class="logo" title="NordVPN"><img src="logos/nordvpn.png" alt="NordVPN" loading="lazy"></span>
+    </div>
+  </section>
+
   <section id="installer">
     <div class="section-head">
       <h2>L'installer en 3 étapes</h2>
@@ -261,11 +311,11 @@ footer { border-top: 1px solid var(--line); padding-block: 28px 40px; font-size:
 <script>
 (function () {
   var apps = [
-    { name: "Discord", color: "#5865F2", size: 112 },
-    { name: "Steam", color: "#1B2838", size: 3 },
-    { name: "Spotify", color: "#1DB954", size: 96 },
-    { name: "VLC Media Player", color: "#FF8800", size: 43 },
-    { name: "7-Zip", color: "#3A3A3A", size: 2 }
+    { name: "Discord", logo: "discord", size: 112 },
+    { name: "Steam", logo: "steam", size: 3 },
+    { name: "Spotify", logo: "spotify", size: 96 },
+    { name: "VLC Media Player", logo: "vlc", size: 43 },
+    { name: "7-Zip", logo: "7zip", size: 2 }
   ];
   var rows = document.getElementById("q-rows");
   var bar = document.getElementById("q-bar");
@@ -275,7 +325,7 @@ footer { border-top: 1px solid var(--line); padding-block: 28px 40px; font-size:
   var els = apps.map(function (a, i) {
     var row = document.createElement("div");
     row.className = "row";
-    row.innerHTML = '<span class="chip" style="background:' + a.color + '">' + a.name[0] + '</span>' +
+    row.innerHTML = '<span class="chip has-logo"><img src="logos/' + a.logo + '.png" alt=""></span>' +
       '<div><div class="row-name">' + a.name + '</div><div class="row-state">En attente</div></div>' +
       '<span class="badge">' + (i + 1) + '</span><div class="mini"><i></i></div>';
     rows.appendChild(row);
