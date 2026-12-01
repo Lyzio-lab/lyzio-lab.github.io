@@ -63,6 +63,10 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
 .hero { display: grid; grid-template-columns: 1.05fr 1fr; gap: 48px; align-items: center; padding-block: 40px 72px; }
 .hero-copy { display: flex; flex-direction: column; gap: 22px; min-width: 0; }
 .hero-copy > p { font-size: 1.15rem; color: var(--muted); max-width: 32em; }
+.hero-copy > p.signed { align-self: flex-start; max-width: 100%; font-size: 0.92rem; color: var(--fg); background: var(--accent-soft);
+  border: 1px solid var(--accent); border-radius: 999px; padding: 7px 16px; }
+.signed strong { color: var(--accent); font-weight: 800; }
+.signed span { color: var(--muted); font-family: var(--mono); font-size: 0.78rem; margin-inline: 1px; }
 .cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
 .btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 12px; background: var(--accent); color: var(--on-accent);
   font-weight: 600; font-size: 1.05rem; text-decoration: none; transition: transform .15s ease, box-shadow .15s ease; }
@@ -168,6 +172,7 @@ footer { border-top: 1px solid var(--line); padding-block: 28px 40px; font-size:
 
   <div class="hero">
     <div class="hero-copy">
+      <p class="signed">🐐 Imaginé, codé et peaufiné par <strong>Lyzio</strong> <span>aka</span> <strong>Le B</strong> <span>aka</span> <strong>The GOAT</strong></p>
       <h1>Toutes tes applis. Un seul clic.</h1>
       <p>Choisis tes applis, clique sur Installer. FastInstall les installe toutes d'une traite, en silence et en un rien de temps : aucune fenêtre, aucun « Suivant », rien à valider. Et ensuite, il garde tout à jour, pilotes compris.</p>
       <div class="cta">
