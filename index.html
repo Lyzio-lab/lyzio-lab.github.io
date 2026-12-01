@@ -133,6 +133,9 @@ details[open] summary::after { content: "–"; }
 details p { color: var(--muted); padding-bottom: 16px; max-width: 62ch; }
 
 footer { border-top: 1px solid var(--line); padding-block: 28px 40px; font-size: 0.85rem; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+.credit { flex-basis: 100%; margin: 0 0 6px; font-family: var(--display); font-size: 1.15rem; color: var(--fg); }
+.credit strong { color: var(--accent); font-weight: 800; }
+.credit .aka { color: var(--muted); font-family: var(--mono); font-size: 0.8rem; margin-inline: 2px; }
 
 @media (max-width: 860px) {
   .hero { grid-template-columns: 1fr; padding-block: 16px 48px; }
@@ -302,6 +305,7 @@ footer { border-top: 1px solid var(--line); padding-block: 28px 40px; font-size:
   </section>
 
   <footer>
+    <p class="credit">Créé par <strong>Lyzio</strong> <span class="aka">alias</span> <strong>Le B</strong> <span class="aka">alias</span> <strong>The GOAT</strong> 🐐</p>
     <span>FastInstall 3.1 · fait pour les potes</span>
     <span>Les noms et logos des applis appartiennent à leurs éditeurs.</span>
   </footer>
